@@ -131,7 +131,7 @@ Thanks</p>
 
 <p>Once the strategy is running the strategy column will turn green while running and yellow when finished. When the Strategy/Strategy Mgr (optional) are complete the status column will be updated with the current state (states are set by the strategy).</p>
 
-[![ScreenShot](https://raw.githubusercontent.com/simonnallen/trade-manager/master/docs/tradingdaytab.png)]
+[![ScreenShot](https://raw.githubusercontent.com/trade-manager/trade-manager/master/docs/tradingdaytab.png)]
 
 <p><b>Contract Tab</b></p>
 <p>This tab can be used to monitor a running strategy. The charts will update every 5 seconds when the strategy is running also running strategies can be cancelled here. </p>
@@ -147,7 +147,7 @@ Thanks</p>
 
 <p>The lower table details each trade. The report can be run by account, date range and whether to included contracts not traded at all. All column are sort-able by clicking the column header. The log can be saved as a csv file. Double click on a contract row will take you to the Contract Tab to view the chart details</p>
 
-[![ScreenShot](https://raw.githubusercontent.com/simonnallen/trade-manager/master/docs/portfoliotab.png)]
+[![ScreenShot](https://raw.githubusercontent.com/trade-manager/trade-manager/master/docs/portfoliotab.png)]
 
 <p><b>Configuration Tab</b></p>
 This tab is used to define (use drop down bottom left) the following:
@@ -156,7 +156,7 @@ This tab is used to define (use drop down bottom left) the following:
 <p>3/ Indicators and their attributes for charts. These must be defined before they can be used by the strategy.</p>
 <p>4/ Entry limits, this tables uses stock price ranges to defines Stop/Limit ranges, % Ranges for bars, rounding of shares, price rounding over/under whole/half numbers and pivot ranges i.e. stock price in the range of $15.01-$30 may have STPLMT range 0.04c, round shares on orders nearest 100 shares and round price to 0.05c i.e. a buy order at 23.95 by 23.99 rounds over the whole number to 24.01 by 24.05</p>
 
-[![ScreenShot](https://raw.githubusercontent.com/simonnallen/trade-manager/master/docs/configurationtab.png)]
+[![ScreenShot](https://raw.githubusercontent.com/trade-manager/trade-manager/master/docs/configurationtab.png)]
 
 <p><b>Strategy Tab</b></p>
 
@@ -166,4 +166,4 @@ This tab is used to define (use drop down bottom left) the following:
 
 <p>This tab allows you to save (and version), delete, compile and create a default template for a newly defined strategy (see Configuration tab, config.properties defines the template strategy to use).</p>
 
-[![ScreenShot](https://raw.githubusercontent.com/simonnallen/trade-manager/master/docs/strategytab.png)]
+[![ScreenShot](https://raw.githubusercontent.com/trade-manager/trade-manager/master/docs/strategytab.png)]
