@@ -140,7 +140,7 @@ Thanks</p>
 
 <p>The chart indicators are defined for the strategy and run in their own thread.</p>
 
-[![ScreenShot](https://raw.githubusercontent.com/simonnallen/trade-manager/master/docs/contracttab.png)]
+[![ScreenShot](https://raw.githubusercontent.com/trade-manager/trade-manager/master/docs/contracttab.png)]
 
 <p><b>Portfolio Tab</b></p>
 <p>This tab is the trading log for the application. The top table is a summary by month & grand total by year, detailing the Batting Average, Simple Sharpe ratio (Win Amt/Loss AMT)/(# Wins/# Losses), Total contracts traded and Total possible Contracts to trade.</p>
