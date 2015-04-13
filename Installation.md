@@ -14,7 +14,7 @@ Installation Windows (XP/7 tested)
 
 3.	If you installed MySQL on a different server (P.C) to the one you want to run the trade-manager on you will need to edit the server name (default is localhost) in both ant\build.properties and config\META-INF\persistence.xml files.
 
-4.	Edit Built.bat in the C:\trade-manager directory. Change the JAVA_HOME property to point to the Java J2SE dir. Current setting is C:\Program Files\Java\jdk1.7.0_21. Check which dir was created when you installed J2SE.
+4.	Edit Built.bat in the C:\trade-manager directory. Change the JAVA_HOME property to point to the Java J2SE dir. Current setting is C:\Program Files\Java\jdk1.8.0_40. Check which dir was created when you installed J2SE.
 
 5.  In build.bat change the TARGET to 'createDB' as first time you want to create the DB/Trader user. Now run the build.bat this should create the database. If it fails to create the database it is due to an incorrect root password being set in the build.properties.
 
@@ -154,36 +154,36 @@ $ sudo service mysql.server start
 
 <b>Java JDK SE installation uBuntu</b>
 
-1/ Download the jdk i.e. The installation file I use is  jdk-7u4-linux-i586.tar.gz
+1/ Download the jdk i.e. The installation file I use is  jdk-8u4-linux-i586.tar.gz
 
 2/ Open a termial Ubuntu Alt-Ctr-T 
 
-3/ To add our PPA and install the latest Oracle Java 7 in Ubuntu (supports Ubuntu 12.04, 11.10, 11.04 and 10.04), use the commands below:
+3/ To add our PPA and install the latest Oracle Java 8 in Ubuntu (supports Ubuntu 12.04, 11.10, 11.04 and 10.04), use the commands below:
 sudo add-apt-repository ppa:webupd8team/java
 sudo apt-get update
-sudo apt-get install oracle-java7-installer
+sudo apt-get install oracle-java8-installer
 
 4/ Update environment variables to point to the newly installed JDK by editing the /etc/environment file. $sudo nano /etc/environment
-JAVA_HOME=/usr/lib/jvm/java-7-oracle
-PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/lib/jvm/java-7-oracle/bin" 
+JAVA_HOME=/usr/lib/jvm/java-8-oracle
+PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/lib/jvm/java-8-oracle/bin" 
 
 5/ Refresh the environment variable. $source /etc/environment
 
 6/ Verify that the updated environment variables are in place and the path to the JDK is valid
 $ echo $JAVA_HOME
-/usr/lib/jvm/java-7-oracle
+/usr/lib/jvm/java-8-oracle
 $ echo $PATH
-/usr/lib/lightdm/lightdm:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/lib/jvm/java-7-oracle/bin
+/usr/lib/lightdm/lightdm:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/lib/jvm/java-8-oracle/bin
 $ javac -version
-javac 1.7.0_21
+javac 1.8.0_40
 
 7/ Update Java alternative list. You want to set a higher priority for the new JDK. On my system this is the result when I query the alternatives:
 $ update-alternatives --verbose --query java
 Link: java
 Status: auto
-Best: /usr/lib/jvm/java-7-openjdk/jre/bin/java
-Value: /usr/lib/jvm/java-7-openjdk/jre/bin/java
-Alternative: /usr/lib/jvm/java-7-openjdk/jre/bin/java
+Best: /usr/lib/jvm/java-8-openjdk/jre/bin/java
+Value: /usr/lib/jvm/java-8-openjdk/jre/bin/java
+Alternative: /usr/lib/jvm/java-8-openjdk/jre/bin/java
 Priority: 1061
 Slaves:
-java.1.gz /usr/lib/jvm/java-7-openjdk/jre/man/man1/java.1.gz
+java.1.gz /usr/lib/jvm/java-8-openjdk/jre/man/man1/java.1.gz
