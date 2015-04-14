@@ -32,19 +32,21 @@ Thanks</p>
 
 <p>There are separated strategies for entry and management (optional) of positions. Strategies fired on completion of a base candle or at 5sec intervals or on last price if price is out side the H/L of forming bar. The account balances, realized/unrealized P/L  are available to strategies and are updated as changes occur. This allows for better risk management of the account when sizing a position.</p>
 
-<p>7/ Download open positions from IB TWS. This allows you to run a strategy to manage that position.</p>
+<p>7/ Support for parameters by strategy that can then be entered for each Tradestrategy and can then be accessed in your strategy at run-time i.e support/resistance prices, a fixed purchase quantity, previous Vwap value.</p>
 
-<p>8/ Import symbols in csv format for daily setup and back testing. See IB/TWS File/Export Contracts</p>
+<p>8/ Download open positions from IB TWS. This allows you to run a strategy to manage that position.</p>
 
-<p>9/ Support for any indicator that is derived from price/volume. Indicator parameters are defined and configured via generic code/code attribute tables in the Configuration Tab i.e. No DB changes required for new indicators.</p>
+<p>9/ Import symbols in csv format for daily setup and back testing. See IB/TWS File/Export Contracts</p>
 
-<p>10/ Configurable trade parameter supported i.e. STPLMT amts, roll up/down on whole/half number, bar % ranges e.t.c all via UI and generic table support for future parms.</p>
+<p>10/ Support for any indicator that is derived from price/volume. Indicator parameters are defined and configured via generic code/code attribute tables in the Configuration Tab i.e. No DB changes required for new indicators.</p>
 
-<p>11/ Time-zone support for local vs market time-zone.</p>
+<p>11/ Configurable trade parameter supported i.e. STPLMT amts, roll up/down on whole/half number, bar % ranges e.t.c all via UI and generic table support for future parms.</p>
 
-<p>12/ Support for IB TWS Financial Accounts and orders.</p>
+<p>12/ Time-zone support for local vs market time-zone.</p>
 
-<p>13/ When not connected to IB TWS the application can download data from Yahoo finance.</p>
+<p>13/ Support for IB TWS Financial Accounts and orders.</p>
+
+<p>14/ When not connected to IB TWS the application can download data from Yahoo finance.</p>
 
 <p><b>Tradingday Tab</b></p>
 <p>When the application is started you will be asked to either run in Live mode or Test mode. If live is selected the application will connect to the instance of IB TWS that is running. If the connection is successful then the application will set the account and pull the available balances. Note these are updated when ever they change in TWS for that account.</p>
