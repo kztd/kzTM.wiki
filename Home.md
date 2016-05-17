@@ -16,7 +16,7 @@ Thanks</p>
 
 [How to implement a strategy video](http://www.youtube.com/watch?v=kfZ3vjf3M2A&feature=youtu.be)
 
-<p>IB TWS first interface built + backtest interface (tested on Win XP/7 & Ubuntu linux 12.04)</p>
+<p>IB TWS first interface built + backtest interface (tested on MAC OS, Win XP/7/10 & Ubuntu linux 12.04)</p>
 
 <p>1/ Historical candle chart data on any Interactive Brokers (IB) Trader Workstation (TWS) supported time frame i.e. 30sec/1min/2/5/15/30/60-Daily download from TWS and stored. The trade strategy time-frame is defined in UI when you setup the contract to trade for that day.</p>
 
