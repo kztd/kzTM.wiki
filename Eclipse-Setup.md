@@ -28,4 +28,6 @@ Or to import directly from Git repository.
 
 5/ Now select the project from the Package Workspace tree. From the top menu select Project/Properties then select Java Build Path. On the Source Tab make sure the following folders are included /config, /core/src, /core/test, /trade/src, /trade/test and /strategies. On the Libraries Tab Add Jars and select all jars in the /lib dir, then select add External Jars and select tools.jar from the Java SE install directory. Then select Add Library and select JUnit select JUnit4 from the dropdown and finish.
 
-5/ Now complete steps 2 through 5 above.
+6/ Now complete steps 2 through 5 above.
+
+Note MAC O/S users need to change the Run/Configuration and uncheck the option  -XstartOnFirstThread
