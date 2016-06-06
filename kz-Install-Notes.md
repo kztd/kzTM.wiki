@@ -4,20 +4,21 @@
 4. Now select the project -> Project/Properties  
 
    -> Java Build Path  
-
-          -> Source Tab make sure the following 6 folders are included: /config, /core/src, /core/test, /trade/src,
+      -> Source Tab make sure the following 6 folders are included: /config, /core/src, /core/test, /trade/src,
                    /trade/test and /strategies.   
-
           -> Libraries Tab:  
-
                     Add Jars and select all jars in the /lib dir (lib dir missing is ok too)  
-
           -> add External Jars   
-
                 select tools.jar from C:\Program Files\Java\jdk1.8.0_91\lib (current Java SE install directory)  
-
           -> remove missing old version of tools.jar (if needed)  
 
           -> Add Library and select JUnit select JUnit4 from the dropdown and finish.  
-
+5. Top menu, Run/Run Configurations  
+     select/ TradeAppMain   
+              project Name trade-manager,  
+              Main class org.trade.ui.TradeAppMain  
+      Arguments tab and add VM arg  
+              -Duser.timezone=America/New_York  
+              -Dlog4j.configuration=file:"config.properties"  
+        where the timezone is your local server (p.c) timezone.
    - 
