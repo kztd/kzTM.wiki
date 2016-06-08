@@ -23,6 +23,8 @@
         where the timezone is your local server (p.c) timezone.  
 6. Error: org.hibernate.engine.jdbc.spi.SqlExceptionHelper:131 - Connections could not be acquired from the underlying database!  
       - MySQL service is running  
+7. Run Build.bat to create DB  
+      - add C:\Program Files\MySQL\MySQL Server 5.7\bin to environment path
 
 
    - 
