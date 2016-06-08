@@ -15,7 +15,7 @@
 5. Top menu, Run/Run Configurations  
      -> select/ TradeAppMain   
               project Name trade-manager,  
-              Main class org.trade.ui.AppMain  (class name, not src file path)
+              Main class org.trade.ui.TradeAppMain  (class name, not src file path)
       Arguments tab and add VM arg  
               -Duser.timezone=America/New_York  
               -Dlog4j.configuration=file:"c:\ ... \config.properties"  <- needs to be full path
