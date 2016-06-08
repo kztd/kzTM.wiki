@@ -24,7 +24,25 @@
 6. Error: org.hibernate.engine.jdbc.spi.SqlExceptionHelper:131 - Connections could not be acquired from the underlying database!  
       - MySQL service is running  
 7. Run Build.bat to create DB  
-      - add C:\Program Files\MySQL\MySQL Server 5.7\bin to environment path
+      - add C:\Program Files\MySQL\MySQL Server 5.7\bin to environment path  <- didn't help
+      - add to build.bat:  
+            SET SQL_HOME=C:/Program Files/MySQL/MySQL Server 5.7/bin  
+            PATH=%JAVA_HOME%/bin;%PATH%;%SQL_HOME%
+            rem out rem @if defined JAVA_HOME goto javahomedefined  
+            SET JAVA_HOME=C:/Program Files/Java/jdk1.8.0_91    
+            you should get 'BUILD SUCCESSFUL' 
+8. Run again with Target=all, you should get 'BUILD SUCCESSFUL' again  
+9. Edit trademanager.bat:  
+   - set javahome: SET JAVA_HOME=C:/Program Files/Java/jdk1.8.0_91  
+10. Run trademanager.bat  
+   - getting MySQL error in shell, but I see all the buttons!
+
+
+
+
+
+
+
 
 
    - 
