@@ -35,14 +35,10 @@
 9. Edit trademanager.bat:  
    - set javahome: SET JAVA_HOME=C:/Program Files/Java/jdk1.8.0_91  
 10. Run trademanager.bat  
-   - getting MySQL error in shell, but I see all the buttons!
-
-
-
-
-
-
-
-
-
-   - 
+   - getting MySQL error in shell, but I see all the buttons!  
+11. Try running in Eclipse  
+   - getting error, cant find org.trade.ui.TradeAppMain
+   - change back to org.trade.ui.AppMain  no luck
+   - change back to org.trade.ui.TradeAppMain  
+   - clean project
+   - Working now!
