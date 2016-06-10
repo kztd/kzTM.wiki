@@ -10,8 +10,13 @@ To properly resolve all dependencies, check
 [x] Contact all update sites during install to find required software
 Click Next, agree to the license terms, and install.  
 
-From Eclipse: Window->preferences->Team->Git->Configuration  
-  - Add Entry:  Key:  Name e.g. Karl
-                Value: E-mail e.g. karl@gmail.com
+Follow directions here  
+    -> http://wiki.eclipse.org/EGit/User_Guide#Basic_Tutorial:_Adding_a_project_to_version_control  
+
+     -> From Eclipse: Window->preferences->Team->Git->Configuration  
+     - Add Entry:  user.name, Karl
+                   user.email, karl@gmail.com
+     - set environment variable HOME = C:\Users\Karl (in windows system properties)  
+
 
 
