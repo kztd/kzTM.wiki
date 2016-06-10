@@ -42,3 +42,9 @@
    - change back to org.trade.ui.TradeAppMain  
    - clean project
    - Working now!
+12. 1. \config\config.properties  
+- Change trade.tws  
+    .port  
+    .clientID  
+2. Run configuration needs full path config.properties
+
