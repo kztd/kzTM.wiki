@@ -46,5 +46,5 @@
 - Change trade.tws  
     .port  
     .clientID  
-2. Run configuration needs full path config.properties
+
 
